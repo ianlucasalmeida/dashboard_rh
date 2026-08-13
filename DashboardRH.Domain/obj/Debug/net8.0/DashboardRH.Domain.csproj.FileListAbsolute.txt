@@ -1,0 +1,11 @@
+/home/ianlucasalmeida/Projetos/DashboardRH/DashboardRH.Domain/bin/Debug/net8.0/DashboardRH.Domain.deps.json
+/home/ianlucasalmeida/Projetos/DashboardRH/DashboardRH.Domain/bin/Debug/net8.0/DashboardRH.Domain.dll
+/home/ianlucasalmeida/Projetos/DashboardRH/DashboardRH.Domain/bin/Debug/net8.0/DashboardRH.Domain.pdb
+/home/ianlucasalmeida/Projetos/DashboardRH/DashboardRH.Domain/obj/Debug/net8.0/DashboardRH.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/ianlucasalmeida/Projetos/DashboardRH/DashboardRH.Domain/obj/Debug/net8.0/DashboardRH.Domain.AssemblyInfoInputs.cache
+/home/ianlucasalmeida/Projetos/DashboardRH/DashboardRH.Domain/obj/Debug/net8.0/DashboardRH.Domain.AssemblyInfo.cs
+/home/ianlucasalmeida/Projetos/DashboardRH/DashboardRH.Domain/obj/Debug/net8.0/DashboardRH.Domain.csproj.CoreCompileInputs.cache
+/home/ianlucasalmeida/Projetos/DashboardRH/DashboardRH.Domain/obj/Debug/net8.0/DashboardRH.Domain.dll
+/home/ianlucasalmeida/Projetos/DashboardRH/DashboardRH.Domain/obj/Debug/net8.0/refint/DashboardRH.Domain.dll
+/home/ianlucasalmeida/Projetos/DashboardRH/DashboardRH.Domain/obj/Debug/net8.0/DashboardRH.Domain.pdb
+/home/ianlucasalmeida/Projetos/DashboardRH/DashboardRH.Domain/obj/Debug/net8.0/ref/DashboardRH.Domain.dll

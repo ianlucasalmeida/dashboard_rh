@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/DashboardRH.API.props" />
+</Project>
